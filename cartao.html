@@ -70,7 +70,14 @@
       <section class="relative w-[540px] h-[300px] overflow-hidden shrink-0 bg-white shadow-[0_24px_50px_-15px_rgba(0,0,0,0.28)] flex items-center px-8 pb-2 print:w-[90mm] print:h-[50mm] print:shadow-none print:break-after-page">
         <div class="relative z-10 flex flex-col items-center justify-center pr-7">
           <div class="p-2.5 rounded-xl border-[1.5px] border-[#C9A45C]/65 bg-white">
-            <div id="qrcode-junino" class="w-[112px] h-[112px] flex items-center justify-center"></div>
+            <div class="relative w-[112px] h-[112px] flex items-center justify-center">
+              <div id="qrcode-junino" class="w-[112px] h-[112px] flex items-center justify-center"></div>
+              <span class="absolute inset-0 m-auto w-7 h-7 rounded-md bg-white shadow-sm ring-2 ring-white flex items-center justify-center pointer-events-none">
+                <svg class="w-4 h-4 text-[#9E7B3B]" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="4,2 20,2 20,22 12,16 4,22" />
+                </svg>
+              </span>
+            </div>
           </div>
           <p class="mt-2 text-[10px] leading-tight text-center text-stone-500 font-medium tracking-wide">
             Acesse nosso<br />Instagram
@@ -159,7 +166,21 @@
         <div class="relative z-10 flex flex-col items-center justify-center pr-7">
           <div class="p-[1.5px] rounded-xl bg-[linear-gradient(135deg,#D12862_0%,#3B9A7C_50%,#E07A22_100%)]">
             <div class="p-2.5 rounded-[10.5px] bg-white">
-              <div id="qrcode-junino-2" class="w-[112px] h-[112px] flex items-center justify-center"></div>
+              <div class="relative w-[112px] h-[112px] flex items-center justify-center">
+                <div id="qrcode-junino-2" class="w-[112px] h-[112px] flex items-center justify-center"></div>
+                <span class="absolute inset-0 m-auto w-7 h-7 rounded-md bg-white shadow-sm ring-2 ring-white flex items-center justify-center pointer-events-none">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24">
+                    <defs>
+                      <linearGradient id="qr-flag-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="#D12862" />
+                        <stop offset="50%" stop-color="#3B9A7C" />
+                        <stop offset="100%" stop-color="#E07A22" />
+                      </linearGradient>
+                    </defs>
+                    <polygon points="4,2 20,2 20,22 12,16 4,22" fill="url(#qr-flag-grad)" />
+                  </svg>
+                </span>
+              </div>
             </div>
           </div>
           <p class="mt-2 text-[10px] leading-tight text-center text-stone-500 font-medium tracking-wide">
@@ -264,7 +285,14 @@
         <!-- Coluna Esquerda: QR Code sobre fundo branco (garante leitura na câmera) -->
         <div class="relative z-10 flex flex-col items-center justify-center pr-7">
           <div class="p-2 rounded-xl bg-white">
-            <div id="qrcode-junino-3" class="w-[112px] h-[112px] flex items-center justify-center"></div>
+            <div class="relative w-[112px] h-[112px] flex items-center justify-center">
+              <div id="qrcode-junino-3" class="w-[112px] h-[112px] flex items-center justify-center"></div>
+              <span class="absolute inset-0 m-auto w-7 h-7 rounded-md bg-white shadow-sm ring-2 ring-white flex items-center justify-center pointer-events-none">
+                <svg class="w-4 h-4 text-[#141414]" viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="4,2 20,2 20,22 12,16 4,22" />
+                </svg>
+              </span>
+            </div>
           </div>
           <p class="mt-2 text-[10px] leading-tight text-center text-stone-400 font-medium tracking-wide">
             Acesse nosso<br />Instagram
