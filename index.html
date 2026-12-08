@@ -227,20 +227,20 @@
 
   <script>
     gsap.registerPlugin(ScrollTrigger);
+    ScrollTrigger.config({ ignoreMobileResize: true });
 
     // ============================================================
-    // DADOS DO ROLL 3D INFINITO (Pronto para trocar por fotos reais)
-    // Basta preencher `img: "./assets/foto-1.jpg"` em cada item
+    // DADOS DO ROLL 3D INFINITO (Fotos reais do Ateliê Junino)
     // ============================================================
     const CAROUSEL_ITEMS = [
-      { tag: "SÃO JOÃO · DESTAQUE", title: "Vestido Junino", img: null, bg: "linear-gradient(155deg,#1A191E 0%,#0E0D11 100%)", accent: "#D12862" },
-      { tag: "SOB MEDIDA", title: "Traje Infantil", img: null, bg: "linear-gradient(155deg,#1D1B18 0%,#0D0C0E 100%)", accent: "#E07A22" },
-      { tag: "TRADIÇÃO", title: "Conjunto Xadrez", img: null, bg: "linear-gradient(155deg,#151D1B 0%,#0B0D0D 100%)", accent: "#3B9A7C" },
-      { tag: "EXCLUSIVO", title: "Detalhes Bordados", img: null, bg: "linear-gradient(155deg,#1F1B15 0%,#0E0D0F 100%)", accent: "#E5C98B" },
-      { tag: "ALTO PADRÃO", title: "Coleção Quadrilha", img: null, bg: "linear-gradient(155deg,#1E161A 0%,#0D0B0E 100%)", accent: "#D12862" },
-      { tag: "ARTESANAL", title: "Acabamento Fino", img: null, bg: "linear-gradient(155deg,#161D1A 0%,#0B0C0E 100%)", accent: "#3B9A7C" },
-      { tag: "CAMPINA GRANDE", title: "Edição Especial", img: null, bg: "linear-gradient(155deg,#1F1914 0%,#0D0C0E 100%)", accent: "#E07A22" },
-      { tag: "ATELIÊ", title: "Peça Personalizada", img: null, bg: "linear-gradient(155deg,#1C1A16 0%,#0C0B0D 100%)", accent: "#E5C98B" }
+      { tag: "CHAPÉU · PEDRARIAS", title: "Chapéu Preto & Dourado", img: "./assets/galeria-1.jpg" },
+      { tag: "ARRANJO DE CABEÇA", title: "Floral Branco & Palha", img: "./assets/galeria-2.jpg" },
+      { tag: "BORDADO À MÃO", title: "Chapéu Verde Limão", img: "./assets/galeria-3.jpg" },
+      { tag: "QUADRILHA JUNINA", title: "Arranjo Xadrez Azul", img: "./assets/galeria-4.jpg" },
+      { tag: "ALTO PADRÃO", title: "Arranjo Plissado & Strass", img: "./assets/galeria-5.jpg" },
+      { tag: "EDIÇÃO ESPECIAL", title: "Chapéu Branco & Prata", img: "./assets/galeria-6.jpg" },
+      { tag: "EXCLUSIVO", title: "Arranjo Plumas Laranja", img: "./assets/galeria-7.jpg" },
+      { tag: "SOB MEDIDA", title: "Chapéu Caramelo & Strass", img: "./assets/galeria-8.jpg" }
     ];
 
     // Construção do Carrossel Orbital 3D Infinito
