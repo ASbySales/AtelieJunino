@@ -3,14 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ateliê Junino — Links Oficiais</title>
+  <title>Ateliê Modelo — Vitrine &amp; Links (Demo AS Gestão)</title>
+  <meta name="description" content="Modelo demonstrativo de página link na bio com vitrine 3D orbital desenvolvido pela AS Gestão." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ateliê Modelo — Vitrine 3D (Demo AS Gestão)" />
+  <meta property="og:description" content="Exemplo ao vivo de página rápida com vitrine 3D animada, WhatsApp e localização." />
+  <meta name="theme-color" content="#0B0B0D" />
 
-  <!-- Fontes Google -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
@@ -25,191 +28,87 @@
     }
   </script>
 
-  <!-- GSAP + ScrollTrigger -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 </head>
 <body class="min-h-screen bg-[#0B0B0D] text-stone-100 font-body overflow-x-hidden selection:bg-[#D12862] selection:text-white">
 
-  <!-- Barra de progresso no topo com o gradiente da etiqueta (Modelo 2) -->
   <div id="scroll-bar" class="fixed top-0 left-0 right-0 h-[3px] bg-[linear-gradient(90deg,#D12862_0%,#3B9A7C_50%,#E07A22_100%)] origin-left scale-x-0 z-50"></div>
-
-  <!-- Brilho sutil de fundo nas cores da marca -->
   <div id="glow-bg" class="fixed top-[-140px] left-1/2 -translate-x-1/2 w-[520px] h-[520px] rounded-full bg-[radial-gradient(circle,rgba(209,40,98,0.13)_0%,rgba(59,154,124,0.08)_38%,rgba(11,11,13,0)_72%)] pointer-events-none"></div>
 
-  <!-- Varal de bandeirinhas juninas nas 3 cores da etiqueta (zero corte na animação) -->
-  <div id="varal" class="relative z-10 w-full max-w-[460px] mx-auto pt-4 pb-1 px-4 pointer-events-none overflow-visible">
-    <svg class="w-full h-[76px] overflow-visible" viewBox="0 0 420 76" fill="none">
-      <defs>
-        <linearGradient id="cord-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-          <stop offset="0%" stop-color="#D12862" stop-opacity="0.55" />
-          <stop offset="50%" stop-color="#3B9A7C" stop-opacity="0.55" />
-          <stop offset="100%" stop-color="#E07A22" stop-opacity="0.55" />
-        </linearGradient>
-      </defs>
-      <path d="M0 10 Q210 34 420 10" stroke="url(#cord-grad)" stroke-width="1.3" />
-      <g class="bandeira">
-        <polygon points="48,16 74,19 70,46 60,38 50,45" fill="#D12862" fill-opacity="0.32" stroke="#D12862" stroke-opacity="0.7" stroke-width="1" />
-      </g>
-      <g class="bandeira">
-        <polygon points="118,22 144,24 142,51 131,43 120,50" fill="#3B9A7C" fill-opacity="0.3" stroke="#3B9A7C" stroke-opacity="0.68" stroke-width="1" />
-      </g>
-      <g class="bandeira">
-        <polygon points="197,24 223,24 223,52 210,44 197,52" fill="#E07A22" fill-opacity="0.34" stroke="#E07A22" stroke-opacity="0.72" stroke-width="1" />
-      </g>
-      <g class="bandeira">
-        <polygon points="276,24 302,22 300,50 289,43 278,51" fill="#D12862" fill-opacity="0.3" stroke="#D12862" stroke-opacity="0.68" stroke-width="1" />
-      </g>
-      <g class="bandeira">
-        <polygon points="346,19 372,16 370,45 360,38 350,46" fill="#3B9A7C" fill-opacity="0.32" stroke="#3B9A7C" stroke-opacity="0.7" stroke-width="1" />
-      </g>
-    </svg>
-  </div>
+  <span class="ember-idle fixed bottom-4 left-[12%] w-2 h-2 rounded-full bg-[#D12862]/60 blur-[1px] pointer-events-none"></span>
+  <span class="ember-idle fixed bottom-10 left-[32%] w-1.5 h-1.5 rounded-full bg-[#E07A22]/65 pointer-events-none"></span>
+  <span class="ember-idle fixed bottom-6 left-[58%] w-1.5 h-1.5 rounded-full bg-[#3B9A7C]/65 pointer-events-none"></span>
+  <span class="ember-idle fixed bottom-12 left-[82%] w-2 h-2 rounded-full bg-[#D12862]/55 blur-[1px] pointer-events-none"></span>
 
-  <!-- Faíscas de São João nas 3 cores da marca subindo continuamente -->
-  <span class="ember-idle fixed bottom-4 left-[10%] w-2 h-2 rounded-full bg-[#D12862]/65 blur-[1px] pointer-events-none"></span>
-  <span class="ember-idle fixed bottom-10 left-[24%] w-1.5 h-1.5 rounded-full bg-[#E07A22]/70 pointer-events-none"></span>
-  <span class="ember-idle fixed bottom-6 left-[38%] w-1.5 h-1.5 rounded-full bg-[#3B9A7C]/65 pointer-events-none"></span>
-  <span class="ember-idle fixed bottom-12 left-[52%] w-2 h-2 rounded-full bg-[#D12862]/55 blur-[1px] pointer-events-none"></span>
-  <span class="ember-idle fixed bottom-4 left-[66%] w-1.5 h-1.5 rounded-full bg-[#E07A22]/65 pointer-events-none"></span>
-  <span class="ember-idle fixed bottom-8 left-[78%] w-2 h-2 rounded-full bg-[#3B9A7C]/60 blur-[1px] pointer-events-none"></span>
-  <span class="ember-idle fixed bottom-16 left-[88%] w-1.5 h-1.5 rounded-full bg-[#D12862]/65 pointer-events-none"></span>
-  <span class="ember-idle fixed bottom-2 left-[16%] w-1 h-1 rounded-full bg-[#3B9A7C]/75 pointer-events-none"></span>
-  <span class="ember-idle fixed bottom-14 left-[72%] w-1 h-1 rounded-full bg-[#E07A22]/75 pointer-events-none"></span>
-
-  <!-- Container Mobile-First -->
-  <main class="relative z-10 max-w-[440px] mx-auto px-5 pt-1 pb-16">
-
-    <!-- Cabeçalho minimalista -->
+  <main class="relative z-10 max-w-[440px] mx-auto px-5 pt-10 pb-16">
     <header class="text-center flex flex-col items-center">
-      <div id="logo-junino" class="relative p-[1.5px] rounded-full bg-[linear-gradient(135deg,#D12862_0%,#3B9A7C_50%,#E07A22_100%)] shadow-[0_20px_50px_-12px_rgba(0,0,0,0.85)]">
-        <div class="w-32 h-32 rounded-full overflow-hidden bg-black flex items-center justify-center p-3.5">
-          <img
-            src="./assets/logo-junino-branco.jpg"
-            alt="Logo Ateliê Junino"
-            class="w-full h-full object-contain rounded-full mix-blend-screen select-none"
-          />
+      <div id="logo-demo" class="relative p-[1.5px] rounded-full bg-[linear-gradient(135deg,#D12862_0%,#3B9A7C_50%,#E07A22_100%)] shadow-[0_20px_50px_-12px_rgba(0,0,0,0.85)]">
+        <div class="w-28 h-28 rounded-full bg-black flex items-center justify-center">
+          <span class="font-lux font-bold text-4xl text-white tracking-wider">AM</span>
         </div>
       </div>
 
       <h1 class="hero-item mt-4 font-lux font-bold text-4xl text-white tracking-wide">
-        Ateliê Junino
+        Ateliê Modelo
       </h1>
-
       <p class="hero-item mt-1 text-sm text-stone-400">
-        Adereços, Figurinos e Consertos.
+        Peças autorais &amp; sob medida · Modelo demonstrativo
       </p>
     </header>
 
-    <!-- ============================================================ -->
-    <!-- ROLL HORIZONTAL 3D INFINITO (ACIMA DO BOTÃO WHATSAPP)        -->
-    <!-- ============================================================ -->
     <section class="hero-item mt-6 mb-1 select-none">
-      <div
-        id="orbit-stage"
-        class="relative w-full h-[215px] flex items-center justify-center overflow-visible cursor-grab active:cursor-grabbing touch-pan-y"
-        aria-label="Vitrine Ateliê Junino"
-      ></div>
+      <div id="orbit-stage" class="relative w-full h-[215px] flex items-center justify-center overflow-visible cursor-grab active:cursor-grabbing touch-pan-y"></div>
       <div class="text-center mt-1">
         <p id="orbit-title" class="font-lux font-bold text-xl text-white leading-snug"></p>
       </div>
     </section>
 
-    <!-- Lista de Links -->
     <section class="mt-5 space-y-3">
-
-      <!-- Link 1: WhatsApp -->
-      <a
-        href="https://wa.me/5583986680720?text=Ol%C3%A1!%20Vim%20pelo%20link%20do%20Ateli%C3%AA%20Junino."
-        target="_blank"
-        rel="noopener"
-        class="link-card relative overflow-hidden group flex items-center justify-between px-4 py-3.5 rounded-2xl bg-white text-stone-950 shadow-[0_14px_30px_-10px_rgba(0,0,0,0.6)] hover:bg-stone-50 hover:-translate-y-0.5 active:scale-[0.99] transition"
-      >
+      <a href="https://asales.online" target="_blank" rel="noopener" class="link-card relative overflow-hidden group flex items-center justify-between px-4 py-3.5 rounded-2xl bg-white text-stone-950 shadow-[0_14px_30px_-10px_rgba(0,0,0,0.6)] hover:bg-stone-50 hover:-translate-y-0.5 transition">
         <span class="cta-sheen absolute inset-y-0 -left-1/2 w-1/3 bg-gradient-to-r from-transparent via-[#3B9A7C]/20 to-transparent skew-x-[-20deg] pointer-events-none"></span>
         <div class="relative z-10 flex items-center gap-3.5">
           <span class="w-10 h-10 rounded-full bg-[linear-gradient(135deg,#3B9A7C,#E07A22)] text-white flex items-center justify-center shrink-0">
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
-            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
           </span>
           <div>
-            <p class="font-bold text-[15px] leading-tight">WhatsApp</p>
-            <p class="text-xs text-stone-600 mt-0.5">(83) 98668-0720</p>
+            <p class="font-bold text-[15px] leading-tight">Quero um site neste estilo</p>
+            <p class="text-xs text-stone-600 mt-0.5">Falar com a AS Gestão</p>
           </div>
         </div>
         <span class="relative z-10 text-stone-900 font-semibold group-hover:translate-x-1 transition">→</span>
       </a>
 
-      <!-- Link 2: Instagram -->
-      <a
-        href="https://www.instagram.com/_ateliejunino/"
-        target="_blank"
-        rel="noopener"
-        class="link-card group flex items-center justify-between px-4 py-3.5 rounded-2xl bg-white/[0.06] hover:bg-white/[0.11] hover:-translate-y-0.5 active:scale-[0.99] transition"
-      >
+      <a href="https://asales.online" target="_blank" rel="noopener" class="link-card group flex items-center justify-between px-4 py-3.5 rounded-2xl bg-white/[0.06] hover:bg-white/[0.11] hover:-translate-y-0.5 transition">
         <div class="flex items-center gap-3.5">
           <span class="w-10 h-10 rounded-full bg-[linear-gradient(135deg,#D12862,#E07A22)] text-white flex items-center justify-center shrink-0">
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
-              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
-            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
           </span>
           <div>
             <p class="font-semibold text-[15px] text-white leading-tight">Instagram</p>
-            <p class="text-xs text-stone-400 mt-0.5">@_ateliejunino</p>
+            <p class="text-xs text-stone-400 mt-0.5">@sua_marca_aqui</p>
           </div>
         </div>
         <span class="text-stone-400 group-hover:text-white group-hover:translate-x-1 transition">→</span>
       </a>
 
-      <!-- Link 3: Localização -->
-      <a
-        href="https://www.google.com/maps/search/?api=1&query=Rua+Dr+Joao+Marinheiro+174B+Campina+Grande+PB"
-        target="_blank"
-        rel="noopener"
-        class="link-card group flex items-center justify-between px-4 py-3.5 rounded-2xl bg-white/[0.06] hover:bg-white/[0.11] hover:-translate-y-0.5 active:scale-[0.99] transition"
-      >
+      <a href="https://www.google.com/maps/search/?api=1&query=Campina+Grande+PB" target="_blank" rel="noopener" class="link-card group flex items-center justify-between px-4 py-3.5 rounded-2xl bg-white/[0.06] hover:bg-white/[0.11] hover:-translate-y-0.5 transition">
         <div class="flex items-center gap-3.5">
           <span class="w-10 h-10 rounded-full bg-[linear-gradient(135deg,#D12862,#3B9A7C)] text-white flex items-center justify-center shrink-0">
-            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
-              <circle cx="12" cy="10" r="3"/>
-            </svg>
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
           </span>
           <div>
             <p class="font-semibold text-[15px] text-white leading-tight">Localização</p>
-            <p class="text-xs text-stone-400 mt-0.5">Rua Dr. João Marinheiro, 174B</p>
+            <p class="text-xs text-stone-400 mt-0.5">Campina Grande, PB</p>
           </div>
         </div>
         <span class="text-stone-400 group-hover:text-white group-hover:translate-x-1 transition">→</span>
       </a>
-
-      <!-- Link cruzado para Tiaras da Mimi -->
-      <a
-        href="https://tiarasdamimi.asales.online"
-        target="_blank"
-        rel="noopener"
-        class="link-card group flex items-center justify-between px-4 py-3.5 rounded-2xl bg-[#E0F0F0] text-[#245C5F] shadow-sm hover:-translate-y-0.5 transition"
-      >
-        <div class="flex items-center gap-3.5">
-          <span class="w-10 h-10 rounded-full overflow-hidden bg-[#E0F0F0] flex items-center justify-center shrink-0">
-            <img src="./assets/logo-mimi-claro.jpg" alt="Tiaras da Mimi" class="w-full h-full object-cover rounded-full" />
-          </span>
-          <div>
-            <p class="font-bold text-[15px] leading-tight">Tiaras da Mimi</p>
-            <p class="text-xs text-[#357E82] mt-0.5">Acessórios feitos com carinho.</p>
-          </div>
-        </div>
-        <span class="text-[#357E82] group-hover:translate-x-1 transition">→</span>
-      </a>
-
     </section>
 
-    <!-- Rodapé com barra fina no gradiente do cartão -->
     <footer class="link-card mt-10 text-center space-y-2.5">
       <div class="h-[2px] w-20 mx-auto rounded-full bg-[linear-gradient(90deg,#D12862_0%,#3B9A7C_50%,#E07A22_100%)]"></div>
-      <p class="text-xs text-stone-500">Ateliê Junino · Campina Grande, PB</p>
+      <p class="text-xs text-stone-500">Modelo demonstrativo · <a href="https://asales.online" class="text-stone-300 underline underline-offset-2">AS Gestão</a></p>
     </footer>
   </main>
 
@@ -217,203 +116,63 @@
     gsap.registerPlugin(ScrollTrigger);
     ScrollTrigger.config({ ignoreMobileResize: true });
 
-    // ============================================================
-    // DADOS DO ROLL 3D INFINITO (Fotos reais do Ateliê Junino)
-    // ============================================================
     const CAROUSEL_ITEMS = [
-      { title: "Chapéu Preto", img: "./assets/galeria-1.jpg" },
-      { title: "Arranjo Floral", img: "./assets/galeria-2.jpg" },
-      { title: "Chapéu Verde", img: "./assets/galeria-3.jpg" },
-      { title: "Arranjo Xadrez", img: "./assets/galeria-4.jpg" },
-      { title: "Arranjo Plissado", img: "./assets/galeria-5.jpg" },
-      { title: "Chapéu Branco", img: "./assets/galeria-6.jpg" },
-      { title: "Plumas Laranja", img: "./assets/galeria-7.jpg" },
-      { title: "Chapéu Caramelo", img: "./assets/galeria-8.jpg" }
+      { title: "Peça Editorial 01", bg: "linear-gradient(155deg,#25141D 0%,#0E0D11 100%)", accent: "#D12862" },
+      { title: "Peça Editorial 02", bg: "linear-gradient(155deg,#13231D 0%,#0B0D0D 100%)", accent: "#3B9A7C" },
+      { title: "Peça Editorial 03", bg: "linear-gradient(155deg,#261A12 0%,#0D0C0E 100%)", accent: "#E07A22" },
+      { title: "Peça Editorial 04", bg: "linear-gradient(155deg,#21161C 0%,#0D0B0E 100%)", accent: "#D12862" },
+      { title: "Peça Editorial 05", bg: "linear-gradient(155deg,#14211C 0%,#0B0C0E 100%)", accent: "#3B9A7C" },
+      { title: "Peça Editorial 06", bg: "linear-gradient(155deg,#241913 0%,#0D0C0E 100%)", accent: "#E07A22" }
     ];
 
-    // Construção do Carrossel Orbital 3D Infinito
     (function initOrbitCarousel() {
       const stage = document.getElementById("orbit-stage");
       const titleEl = document.getElementById("orbit-title");
-      if (!stage) return;
-
       const count = CAROUSEL_ITEMS.length;
       const cards = CAROUSEL_ITEMS.map((item) => {
         const el = document.createElement("div");
-        el.className = "absolute w-[114px] h-[152px] rounded-2xl overflow-hidden shadow-[0_20px_40px_-10px_rgba(0,0,0,0.85)] ring-1 ring-white/15 will-change-transform";
-        if (item.img) {
-          el.innerHTML = `<img src="${item.img}" alt="${item.title}" class="w-full h-full object-cover pointer-events-none select-none" />`;
-        } else {
-          el.style.background = item.bg;
-          el.innerHTML = `
-            <div class="w-full h-full relative flex flex-col items-center justify-center p-3 text-center">
-              <span class="w-8 h-[2px] mb-3 rounded-full" style="background:${item.accent}"></span>
-              <svg class="w-7 h-7 mb-2.5" style="color:${item.accent}" viewBox="0 0 24 24" fill="currentColor" opacity="0.9">
-                <polygon points="4,2 20,2 20,22 12,16 4,22" />
-              </svg>
-              <span class="font-lux font-bold text-[15px] leading-tight text-white">${item.title}</span>
-              <span class="mt-1 text-[9px] uppercase tracking-[0.14em] text-stone-400">Foto em breve</span>
-            </div>`;
-        }
+        el.className = "absolute w-[114px] h-[152px] rounded-2xl overflow-hidden shadow-[0_20px_40px_-10px_rgba(0,0,0,0.85)] ring-1 ring-white/15 will-change-transform flex flex-col items-center justify-center p-3 text-center";
+        el.style.background = item.bg;
+        el.innerHTML = `<span class="w-8 h-[2px] mb-3 rounded-full" style="background:${item.accent}"></span><span class="font-lux font-bold text-[15px] leading-tight text-white">${item.title}</span><span class="mt-1 text-[9px] uppercase tracking-[0.14em] text-stone-400">Sua foto aqui</span>`;
         stage.appendChild(el);
         return el;
       });
 
-      let angle = 0;
-      let velocity = 0.0052;
-      let dragging = false;
-      let lastX = 0;
-      let activeIdx = -1;
+      let angle = 0, dragging = false, lastX = 0, activeIdx = -1;
+      stage.addEventListener("pointerdown", (e) => { dragging = true; lastX = e.clientX; stage.setPointerCapture(e.pointerId); });
+      stage.addEventListener("pointermove", (e) => { if (!dragging) return; angle += (e.clientX - lastX) * 0.0085; lastX = e.clientX; });
+      const end = () => { dragging = false; };
+      stage.addEventListener("pointerup", end);
+      stage.addEventListener("pointercancel", end);
 
-      stage.addEventListener("pointerdown", (e) => {
-        dragging = true;
-        lastX = e.clientX;
-        stage.setPointerCapture(e.pointerId);
-      });
-      stage.addEventListener("pointermove", (e) => {
-        if (!dragging) return;
-        const dx = e.clientX - lastX;
-        lastX = e.clientX;
-        angle += dx * 0.0085;
-      });
-      const endDrag = () => { dragging = false; };
-      stage.addEventListener("pointerup", endDrag);
-      stage.addEventListener("pointercancel", endDrag);
-
-      const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-      function renderOrbit() {
-        if (!dragging && !prefersReduced) {
-          angle += velocity;
-        }
+      const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      gsap.ticker.add(() => {
+        if (!dragging && !reduced) angle += 0.0052;
         const rx = Math.min(stage.clientWidth * 0.42, 168);
-        let bestDepth = -1;
-        let bestIdx = 0;
-
+        let bestDepth = -1, bestIdx = 0;
         for (let i = 0; i < count; i++) {
           const theta = angle + (i / count) * Math.PI * 2;
-          const depth = (Math.cos(theta) + 1) / 2; // 1 = centro frontal, 0 = fundo
+          const depth = (Math.cos(theta) + 1) / 2;
           const x = Math.sin(theta) * rx;
           const y = (1 - depth) * -32 + 12;
           const scale = 0.56 + depth * 0.46;
           const blur = Math.max(0, (1 - depth) * 3.8);
-          const opacity = 0.24 + depth * 0.76;
-          const z = Math.round(depth * 100);
-
-          const card = cards[i];
-          card.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) scale(${scale.toFixed(3)})`;
-          card.style.filter = blur < 0.15 ? "none" : `blur(${blur.toFixed(2)}px)`;
-          card.style.opacity = opacity.toFixed(3);
-          card.style.zIndex = z;
-
-          if (depth > bestDepth) {
-            bestDepth = depth;
-            bestIdx = i;
-          }
+          cards[i].style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) scale(${scale.toFixed(3)})`;
+          cards[i].style.filter = blur < 0.15 ? "none" : `blur(${blur.toFixed(2)}px)`;
+          cards[i].style.opacity = (0.24 + depth * 0.76).toFixed(3);
+          cards[i].style.zIndex = Math.round(depth * 100);
+          if (depth > bestDepth) { bestDepth = depth; bestIdx = i; }
         }
-
-        if (bestIdx !== activeIdx) {
-          activeIdx = bestIdx;
-          if (titleEl) titleEl.textContent = CAROUSEL_ITEMS[bestIdx].title;
-        }
-      }
-
-      gsap.ticker.add(renderOrbit);
+        if (bestIdx !== activeIdx) { activeIdx = bestIdx; titleEl.textContent = CAROUSEL_ITEMS[bestIdx].title; }
+      });
     })();
 
-    const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-    if (!prefersReduced) {
-      // 1. Entrada editorial do topo
-      gsap.from("#logo-junino", { scale: 0.9, opacity: 0, duration: 0.75, ease: "power3.out" });
-      gsap.from(".hero-item", { y: 18, opacity: 0, duration: 0.65, stagger: 0.1, delay: 0.12, ease: "power2.out" });
-
-      // 2. Animações contínuas (parado, sem o usuário mexer)
-      gsap.to("#logo-junino", {
-        y: -5,
-        duration: 2.8,
-        repeat: -1,
-        yoyo: true,
-        ease: "sine.inOut"
-      });
-
-      gsap.to("#glow-bg", {
-        scale: 1.15,
-        opacity: 0.7,
-        duration: 3.6,
-        repeat: -1,
-        yoyo: true,
-        ease: "sine.inOut"
-      });
-
-      // Bandeirinhas balançando pelo topo (sem cortar)
-      gsap.utils.toArray(".bandeira").forEach((b, i) => {
-        gsap.set(b, { transformOrigin: "50% 0%" });
-        gsap.to(b, {
-          rotation: i % 2 === 0 ? 5.2 : -5.2,
-          duration: 1.8 + i * 0.22,
-          repeat: -1,
-          yoyo: true,
-          ease: "sine.inOut"
-        });
-      });
-
-      // Faíscas de São João subindo continuamente em loop infinito
+    if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      gsap.from("#logo-demo", { scale: 0.9, opacity: 0, duration: 0.6, ease: "power3.out" });
+      gsap.from(".hero-item", { y: 16, opacity: 0, duration: 0.55, stagger: 0.08, delay: 0.1, ease: "power3.out" });
+      gsap.to(".cta-sheen", { x: "420%", duration: 1.5, repeat: -1, repeatDelay: 3.4, ease: "power2.inOut" });
       gsap.utils.toArray(".ember-idle").forEach((ember, i) => {
-        gsap.fromTo(ember,
-          { y: 30, opacity: 0 },
-          {
-            y: -window.innerHeight * 0.92,
-            x: i % 2 === 0 ? 22 : -22,
-            duration: 5.5 + (i % 4) * 1.4,
-            delay: i * 0.7,
-            repeat: -1,
-            ease: "none",
-            keyframes: {
-              "0%": { opacity: 0 },
-              "18%": { opacity: 0.85 },
-              "75%": { opacity: 0.65 },
-              "100%": { opacity: 0 }
-            }
-          }
-        );
-      });
-
-      // Brilho sutil passando periodicamente no botão principal do WhatsApp
-      gsap.to(".cta-sheen", {
-        x: "420%",
-        duration: 1.5,
-        repeat: -1,
-        repeatDelay: 3.4,
-        ease: "power2.inOut"
-      });
-
-      // 3. Barra dourada no topo acompanhando o scroll
-      gsap.to("#scroll-bar", {
-        scaleX: 1,
-        ease: "none",
-        scrollTrigger: {
-          trigger: document.body,
-          start: "top top",
-          end: "bottom bottom",
-          scrub: 0.2
-        }
-      });
-
-      // 4. Revelação limpa dos cards no scroll
-      gsap.utils.toArray(".link-card").forEach((card, idx) => {
-        gsap.from(card, {
-          y: 24,
-          opacity: 0,
-          duration: 0.55,
-          delay: idx < 2 ? 0.22 + idx * 0.08 : 0,
-          ease: "power2.out",
-          scrollTrigger: {
-            trigger: card,
-            start: "top 92%",
-            toggleActions: "play none none none"
-          }
-        });
+        gsap.fromTo(ember, { y: 30, opacity: 0 }, { y: -window.innerHeight * 0.9, x: i % 2 === 0 ? 20 : -20, duration: 6 + i, delay: i * 0.9, repeat: -1, ease: "none", keyframes: { "0%": { opacity: 0 }, "20%": { opacity: 0.8 }, "80%": { opacity: 0.6 }, "100%": { opacity: 0 } } });
       });
     }
   </script>
